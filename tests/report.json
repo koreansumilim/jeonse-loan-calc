@@ -1,0 +1,434 @@
+{
+  "generated_at": "2026-12-21T04:34:25.641038+09:00",
+  "today": "2026-12-21",
+  "deploy_url": "https://koreansumilim.github.io/jeonse-loan-calc/",
+  "passed": 68,
+  "failed": 0,
+  "total": 68,
+  "metrics": {
+    "desktop_landing": {
+      "docScrollWidth": 1280,
+      "innerWidth": 1280,
+      "offenders": []
+    },
+    "mobile_landing": {
+      "docScrollWidth": 390,
+      "innerWidth": 390,
+      "offenders": []
+    },
+    "console_errors": [],
+    "page_errors": [],
+    "external_requests": [],
+    "failed_requests": []
+  },
+  "results": [
+    {
+      "id": "static.root",
+      "name": "index.html HTTP 200 text/html",
+      "ok": true,
+      "detail": "200 text/html 43393b"
+    },
+    {
+      "id": "static.styles.css",
+      "name": "styles.css HTTP 200 (css)",
+      "ok": true,
+      "detail": "200 text/css 24289b"
+    },
+    {
+      "id": "static.app.js",
+      "name": "app.js HTTP 200 (javascript)",
+      "ok": true,
+      "detail": "200 text/javascript 29898b"
+    },
+    {
+      "id": "static.config.js",
+      "name": "config.js HTTP 200 (javascript)",
+      "ok": true,
+      "detail": "200 text/javascript 3426b"
+    },
+    {
+      "id": "static.robots.txt",
+      "name": "robots.txt HTTP 200 (text/plain)",
+      "ok": true,
+      "detail": "200 text/plain 94b"
+    },
+    {
+      "id": "static.sitemap.xml",
+      "name": "sitemap.xml HTTP 200 (xml)",
+      "ok": true,
+      "detail": "200 text/xml 292b"
+    },
+    {
+      "id": "static.nojekyll",
+      "name": ".nojekyll empty file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.robots",
+      "name": "robots.txt Allow + Sitemap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.sitemap",
+      "name": "sitemap.xml loc = deploy URL · lastmod 2026-12-21",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.title",
+      "name": "title: 2027 전세대출 이자·한도 비교 계산기 + 신생아 특례·신혼·청년·버팀목",
+      "ok": true,
+      "detail": "2027 전세대출 이자·한도 비교 계산기 | 신생아 특례·신혼·청년·버팀목"
+    },
+    {
+      "id": "seo.description",
+      "name": "description: 2027 기준·4개 상품·금리·한도·순자산 3억 7,400 반영",
+      "ok": true,
+      "detail": "184자"
+    },
+    {
+      "id": "seo.canonical",
+      "name": "canonical = deploy URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.og",
+      "name": "OG title/description/url/image/type/locale ko_KR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.twitter",
+      "name": "twitter summary_large_image card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.verify_meta",
+      "name": "google-site-verification meta tag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.lang",
+      "name": "html lang=ko + robots index,follow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.jsonld.faq",
+      "name": "JSON-LD FAQPage 10문항",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "seo.jsonld.app",
+      "name": "JSON-LD WebApplication + 무료 offer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "seo.faq_match",
+      "name": "화면 FAQ 10문항 ↔ JSON-LD 질문 완전 일치",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "id": "policy.constants",
+      "name": "POLICY: 기준일 2026-12-21 · 순자산 3억 7,400 · 지방 −0.2%p · 최저 1.0%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "policy.rate_tables",
+      "name": "금리표 4종 DOM 값 = 공식 금리표(신생아 9×4·신혼 4×4·청년 4·일반 4×3)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "engine.cases",
+      "name": "evaluateAll 독립 Python 대조 25케이스",
+      "ok": true,
+      "detail": "25/25"
+    },
+    {
+      "id": "dom.default_best",
+      "name": "기본값(3억·5천·수도권·신혼·1자녀·순자산 2억) → 신혼부부전용 전세자금 · 2.9% · 2억 4,000만원 · 580,000원",
+      "ok": true,
+      "detail": "신혼부부전용 전세자금 / 2.9% / 2억 4,000만원 / 580,000원"
+    },
+    {
+      "id": "dom.default_badge",
+      "name": "배지: 최저 금리 · 2.9%",
+      "ok": true,
+      "detail": "최저 금리 · 2.9%"
+    },
+    {
+      "id": "dom.default_breakdown",
+      "name": "내역: 보증금 3억원 · 한도 2.5억원 → 대출 2억 4,000만원 · 자기자금 6,000만원 · 월 580,000원 · 시중 900,000원 · 절감 320,000원",
+      "ok": true,
+      "detail": "임차보증금 3억원 대출 한도 (호당 2억 5,000만원 · 보증금 80%) 2억 4,000만원 자기자금 (보증금 − 대출) 6,000만원 기본금리 2.9% 우대금리 0% 최종 적용 금리(연) 2.9% 월 이자 (만기일시상환 기준) 580,000원 연 이자 6,960,000원 시중은행 4.5% 월 이자 900,000원 월 절감액 320,000원"
+    },
+    {
+      "id": "dom.default_sub",
+      "name": "요약: 자격 충족 3개 · 자기자금 6,000만원 · 월 320,000원 절약",
+      "ok": true,
+      "detail": "자격을 충족한 상품 3개 중 가장 낮은 금리예요. 자기자금은 6,000만원, 시중은행(4.5%)보다 월 320,000원 아껴요."
+    },
+    {
+      "id": "dom.product_count",
+      "name": "상품 카드 4개 렌더",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "id": "dom.product_eligibility",
+      "name": "기본: 신생아만 대상 아님 / 신혼·청년·일반 대상",
+      "ok": true,
+      "detail": "{'newborn': 'false', 'newlywed': 'true', 'youth': 'true', 'general': 'true'}"
+    },
+    {
+      "id": "dom.ineligible_reasons",
+      "name": "신생아 카드: '최근 2년 내 출산·입양 아님' 등 사유 표시",
+      "ok": true,
+      "detail": "신생아 특례 버팀목 | 대상 아님 | 최근 2년 내 출산·입양 아님"
+    },
+    {
+      "id": "dom.general_card",
+      "name": "일반 버팀목 카드: 3.2% · 2억 4,000만원 · 640,000원 · 신혼 완화 표시",
+      "ok": true,
+      "detail": "일반 버팀목 | 신청 가능 | 적용 금리 | 3.2% | 대출 가능액 | 2억 4,000만원 | 월 이자 | 640,000원 |  | 기본 3.2% · 한도 2억 5,000만원 · 보증금 80% · 신혼·2자녀 이상 가구 완화 한도·비율 적용. |  | 시중은행 4.5% 대비 월 260,000원 절감"
+    },
+    {
+      "id": "dom.youth_card",
+      "name": "청년전용 카드: 2.9% · 1억 5,000만원 · 362,500원",
+      "ok": true,
+      "detail": "청년전용 버팀목 | 신청 가능 | 적용 금리 | 2.9% | 대출 가능액 | 1억 5,000만원 | 월 이자 | 362,500원 |  | 기본 2.9% · 한도 1억 5,000만원 · 보증금 80% · 병역 이행 등 요건 충족 시 최대 만 39세까지 가능. |  | 시중은행 4.5% 대비 월 200,000원 절감"
+    },
+    {
+      "id": "dom.foot",
+      "name": "하단 요약: 최저 금리 신혼부부전용 전세자금 2.9% · 월 320,000원 절감",
+      "ok": true,
+      "detail": "자격 충족 상품 중 최저 금리: 신혼부부전용 전세자금 2.9% — 시중은행 4.5% 기준 월 320,000원 절감."
+    },
+    {
+      "id": "dom.highlight",
+      "name": "금리표 강조: 신혼 row 2(row-base) · 지방 아님 → col 3 cell-hit",
+      "ok": true,
+      "detail": "row-base"
+    },
+    {
+      "id": "dom.newborn_check",
+      "name": "출산 체크 → 신생아 특례 버팀목 2.2% · 2억 4,000만원 · 440,000원 (최저 금리)",
+      "ok": true,
+      "detail": "신생아 특례 버팀목 2.2% 440,000원"
+    },
+    {
+      "id": "dom.newborn_breakdown",
+      "name": "신생아 특례: 특례금리 4년 이자 합계(참고) 21,120,000원",
+      "ok": true,
+      "detail": "일시상환 기준) | 440,000원 | 연 이자 | 5,280,000원 | 시중은행 4.5% 월 이자 | 900,000원 | 월 절감액 | 460,000원 | 특례금리 4년 이자 합계(참고) | 21,120,000원"
+    },
+    {
+      "id": "dom.local_region",
+      "name": "지방 선택 → 신생아 특례 2% (−0.2%p) · 400,000원",
+      "ok": true,
+      "detail": "2% / 400,000원"
+    },
+    {
+      "id": "dom.discount",
+      "name": "우대금리 0.5%p → 신생아 특례 1.5% · 300,000원",
+      "ok": true,
+      "detail": "1.5% / 300,000원"
+    },
+    {
+      "id": "dom.net_asset_over",
+      "name": "순자산 3억 8,000만원 → 대상 상품 없음 · 4개 카드 모두 대상 아님",
+      "ok": true,
+      "detail": "대상 상품 없음"
+    },
+    {
+      "id": "dom.net_asset_reason",
+      "name": "순자산 초과 사유 표시",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.reset",
+      "name": "초기화 → 기본 신혼부부전용 2.9% 복귀",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "dom.chip_deposit",
+      "name": "보증금 2억 칩 → 신혼부부전용 2.9% · 대출 1억 6,000만원 · 386,667원",
+      "ok": true,
+      "detail": "1억 6,000만원 / 386,667원"
+    },
+    {
+      "id": "dom.copy_result",
+      "name": "결과 복사 → 최저 금리·대출·월 이자·절감액 포함",
+      "ok": true,
+      "detail": "2027 전세대출 비교 — 전세대출 계산기 | 보증금 3억원 · 소득 5,000만원 · 수도권 | 최저 금리: 신혼부부전용 전세자금 2.9% | 대출 2억 4,000만원 · 월 이자 580,000원 · 연 이자 6,960,00"
+    },
+    {
+      "id": "dom.copy_link",
+      "name": "링크 복사 → d=25000·i=5000·r=metro·nw=1 쿼리 URL",
+      "ok": true,
+      "detail": "&ch=1&na=20000&nb=0&nw=1&dual=0&disc=0&mr=4.5?d=25000&i=5000&r=metro&age=30&ch=1&na=20000&nb=0&nw=1&dual=0&disc=0&mr=4.5"
+    },
+    {
+      "id": "dom.query_restore_values",
+      "name": "복원 계산값 = 독립 모델 (신생아 특례, 지방 −0.2, 우대 0.2)",
+      "ok": true,
+      "detail": "1.8% / 360,000원 exp 1.8% 360,000"
+    },
+    {
+      "id": "slots.paidkit_default",
+      "name": "기본: AI 부수익 진단기 배너 활성 · CTA = ai-income-finder · target _blank rel noopener",
+      "ok": true,
+      "detail": "https://koreansumilim.github.io/ai-income-finder/"
+    },
+    {
+      "id": "slots.coupang_default_off",
+      "name": "기본: coupangMidBanner·coupangBanner 모두 off(비활성·숨김)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.desktop.landing",
+      "name": "desktop 초기 화면 가로 스크롤 0 (1280px)",
+      "ok": true,
+      "detail": "scrollWidth=1280 / inner=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.desktop.faq_open",
+      "name": "desktop FAQ 모두 펼침 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=1280 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.landing",
+      "name": "mobile 초기 화면 가로 스크롤 0 (390px)",
+      "ok": true,
+      "detail": "scrollWidth=390 / inner=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.faq_open",
+      "name": "mobile FAQ 모두 펼침 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.best",
+      "name": "모바일 기본 결과 신혼부부전용 2.9% · 580,000원",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "layout.mobile.result_overflow",
+      "name": "모바일 결과·상품 카드 후 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "layout.mobile.tap_target",
+      "name": "모바일 계산 버튼 높이 44px 이상",
+      "ok": true,
+      "detail": "44px"
+    },
+    {
+      "id": "slots.mock_mid_visible_first_load",
+      "name": "중간 쿠팡 팁 카드: 첫 로드부터 상시 노출(계산·입력 전) · 활성 상태",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_link",
+      "name": "중간 카드 전체가 단축 URL 링크 · target _blank · rel noopener sponsored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_copy",
+      "name": "중간 카드: kicker·title·desc·CTA·쿠팡 파트너스 표기",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_mid_disclosure",
+      "name": "대가성 문구 공식 원문 그대로 + 11px 회색 캡션",
+      "ok": true,
+      "detail": "11px rgb(139, 147, 171)"
+    },
+    {
+      "id": "slots.mock_mid_position",
+      "name": "중간 카드가 입력 폼 카드 바로 아래(첫 화면 동선) · 결과 카드와 겹치지 않음",
+      "ok": true,
+      "detail": "form bottom=1315 mid y=1331 mid x=100 res x=672"
+    },
+    {
+      "id": "slots.mock_bottom_link",
+      "name": "하단 쿠팡 배너: 활성 · 단축 URL · rel noopener sponsored · 공식 대가성 문구",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_stack",
+      "name": "결과 하단: AI 진단기 배너(위) → 쿠팡 배너(아래) 위아래 스택 · 겹침 없음",
+      "ok": true,
+      "detail": "kit y=5278 h=151 / coupang y=5443"
+    },
+    {
+      "id": "slots.mock_order",
+      "name": "순서: 중간 카드 → 결과·진단기 배너 → 하단 쿠팡 배너",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "slots.mock_overflow",
+      "name": "배너 3종 활성 상태 데스크톱 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=1280 / 넘침=0"
+    },
+    {
+      "id": "slots.mock_mobile",
+      "name": "모바일: 중간 카드 첫 로드부터 노출 · 가로 스크롤 0",
+      "ok": true,
+      "detail": "scrollWidth=390 / 넘침=0"
+    },
+    {
+      "id": "runtime.console",
+      "name": "콘솔 에러 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.pageerror",
+      "name": "페이지 예외 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.external",
+      "name": "외부 네트워크 요청 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "runtime.failed",
+      "name": "리소스 로드 실패 0",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "preview.og",
+      "name": "OG 이미지 previews/og.png 생성 (1200×630)",
+      "ok": true,
+      "detail": "129095b"
+    }
+  ]
+}

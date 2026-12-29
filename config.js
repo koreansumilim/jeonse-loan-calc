@@ -43,7 +43,7 @@ window.JEONSE_LOAN_CONFIG = {
     title: '전세 이사 준비물, 계약 끝나고 급하게 사지 말고 미리 챙겨 두세요',
     description: '이사할 집 현관·창문에 붙이는 문풍지와 틈새 막이 — 전세 계약 후 입주 전에 미리 챙겨 두면 좋은 기본 준비물이에요.',
     ctaLabel: '전세 준비물 살펴보기',
-    url: 'https://link.coupang.com/a/jD4jIQvCxg',
+    url: 'https://link.coupang.com/a/jD4jIQvCxg?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   },
 
@@ -56,7 +56,7 @@ window.JEONSE_LOAN_CONFIG = {
     description: '송희구 『나의 첫 번째 부동산 교과서』 — 전세·매매 계약 전 꼭 알아야 할 부동산 기초를 차근차근 짚어 주는 입문서',
     imageUrl: '',
     ctaLabel: '쿠팡에서 보기',
-    url: 'https://link.coupang.com/a/jD4hXbBDxI',
+    url: 'https://link.coupang.com/a/jD4hXbBDxI?subid=webtool',
     disclosure: '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
   }
 };

@@ -28,8 +28,8 @@ OFFICIAL_DISCLOSURE = "이 포스팅은 쿠팡 파트너스 활동의 일환으�
 MOCK_MID_URL = "https://link.coupang.com/a/MOCKJEONSE1"
 MOCK_BOTTOM_URL = "https://link.coupang.com/a/MOCKJEONSE2"
 # 1팀 쿠팡 파트너스 라이브 단축 링크 (2026-12-21 반영)
-LIVE_MID_URL = "https://link.coupang.com/a/jD4jIQvCxg"
-LIVE_BOTTOM_URL = "https://link.coupang.com/a/jD4hXbBDxI"
+LIVE_MID_URL = "https://link.coupang.com/a/jD4jIQvCxg?subid=webtool"
+LIVE_BOTTOM_URL = "https://link.coupang.com/a/jD4hXbBDxI?subid=webtool"
 
 BUNDLED_LIBS = "/workspace/.local/chromium-deps/root/usr/lib/x86_64-linux-gnu"
 if os.path.isdir(BUNDLED_LIBS):
